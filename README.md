@@ -1,5 +1,13 @@
 # Wording Stock
 
+<!-- tech-stack:start (auto-generated) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+</p>
+<!-- tech-stack:end -->
+
 日本語の豊かな表現（四字熟語・慣用句・ことわざ・詩的フレーズなど）を投稿・共有・発見できる SNS。
 
 **🌐 [wordock.riumu.net](https://wordock.riumu.net)**
