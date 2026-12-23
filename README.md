@@ -174,4 +174,6 @@ OAuth クライアントの種類は `Web application` を使います。
 
 ## ライセンス
 
-MIT
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。2026年12月23日までに MIT License で公開した版には、その版のライセンスがそのまま適用されます。
