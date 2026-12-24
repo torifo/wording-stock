@@ -38,7 +38,7 @@
 | ストレージ | Supabase Storage（アバター画像） |
 | サーバーレス関数 | Supabase Edge Functions（AI コンテンツモデレーション） |
 | Web ホスティング | Vercel（静的 SPA）+ 独自ドメイン `wordock.riumu.net` |
-| Android 配布 | EAS Build（APK 直接配布 / Play Store）※予定 |
+| Android ビルド | EAS Build（APK / Play Store 用の AAB） |
 
 ---
 
@@ -54,7 +54,8 @@ wording-stock/
 │   │   │   └── profile.tsx     # プロフィール（設定・投稿履歴・お気に入り）
 │   │   ├── auth/               # 認証画面
 │   │   │   ├── login.tsx
-│   │   │   └── signup.tsx
+│   │   │   ├── signup.tsx
+│   │   │   └── callback.tsx    # Google ログインの戻り先（セッション交換）
 │   │   ├── user/
 │   │   │   └── [id].tsx        # 他ユーザーのプロフィール・投稿一覧
 │   │   └── post.tsx            # 投稿画面（モーダル）
@@ -63,7 +64,8 @@ wording-stock/
 │   │   ├── PostForm.tsx        # 投稿フォーム（意味・出典・カテゴリ）
 │   │   ├── VoteButtons.tsx     # いいねボタン（debounce・toggle対応）
 │   │   ├── DailySection.tsx    # 今日の表現（横スクロール / 縦積み）
-│   │   └── GreyLayer.tsx       # グレーアウトオーバーレイ
+│   │   ├── GreyLayer.tsx       # グレーアウトオーバーレイ
+│   │   └── MaxWidth.tsx        # PC 表示の幅を中央寄せで制限
 │   ├── hooks/
 │   │   ├── useTimeline.ts      # タイムライン取得・ページネーション
 │   │   ├── usePost.ts          # 投稿（クライアントフィルタ + Supabase INSERT）
@@ -80,9 +82,10 @@ wording-stock/
 │       ├── index.ts            # Expression / Profile / Vote 型
 │       └── database.ts         # Supabase 自動生成型（DB スキーマ）
 ├── supabase/
-│   ├── migrations/             # DB マイグレーション SQL（7本）
+│   ├── migrations/             # DB マイグレーション SQL
 │   └── functions/
 │       └── ai-checker/         # Edge Function（マルチプロバイダー AI モデレーション）
+├── scripts/                    # 表現データの取得・統合・DB への登録
 ├── assets/                     # アイコン・スプラッシュ画像
 ├── docs/
 │   ├── deployment.md           # デプロイ手順（Vercel / Supabase / APK / Play Store）
