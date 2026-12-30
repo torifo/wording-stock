@@ -12,6 +12,9 @@
 
 **🌐 [wordock.riumu.net](https://wordock.riumu.net)**
 
+> **停止中（2026-12-30〜）**：Supabase のプロジェクトにつながらないため、本番は `paused/` の案内だけを出しています。
+> 再開するとき：Supabase を戻す（新しく作り直したら `.env` と Vercel の環境変数も替える）→ `vercel.json` の `buildCommand` を `npx expo export -p web --output-dir dist` に戻して push → GitHub のトピック `unlisted` を外す。
+
 ---
 
 ## サービス概要

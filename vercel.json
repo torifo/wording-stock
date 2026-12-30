@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npx expo export -p web --output-dir dist",
+  "buildCommand": "mkdir -p dist && cp paused/* dist/",
   "outputDirectory": "dist",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
